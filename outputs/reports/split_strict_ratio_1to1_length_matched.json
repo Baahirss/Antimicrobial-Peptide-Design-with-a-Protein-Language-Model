@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-12-19T21:01:31.266761+00:00",
+  "random_seed": 42,
+  "test_fraction": 0.2,
+  "clustering": {
+    "method": "internal_kmer_prefilter_local_alignment",
+    "kmer_length": 3,
+    "identity_threshold": 0.7,
+    "identity_definition": "identical residues in the best local alignment, divided by the length of the shorter sequence",
+    "scoring": {
+      "match": 2,
+      "mismatch": -1,
+      "gap": -2
+    },
+    "sequences": 1722,
+    "alignments_performed": 209294,
+    "pairs_merged": 517,
+    "clusters": 1205,
+    "elapsed_seconds": 208.6
+  },
+  "similarity_aware_split": {
+    "train_size": 1378,
+    "test_size": 344,
+    "train_positives": 650,
+    "test_positives": 211,
+    "train_negatives": 728,
+    "test_negatives": 133,
+    "train_clusters": 1167,
+    "test_clusters": 38,
+    "clusters_present_in_both_partitions": 0
+  },
+  "random_split": {
+    "train_size": 1378,
+    "test_size": 344,
+    "train_positives": 689,
+    "test_positives": 172,
+    "train_negatives": 689,
+    "test_negatives": 172,
+    "train_clusters": 982,
+    "test_clusters": 312,
+    "clusters_present_in_both_partitions": 89
+  }
+}

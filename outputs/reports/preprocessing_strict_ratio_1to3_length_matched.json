@@ -1,0 +1,116 @@
+{
+  "created_at": "2026-12-19T21:19:18.525297+00:00",
+  "random_seed": 42,
+  "length_range": [
+    10,
+    60
+  ],
+  "positive_scope": {
+    "c_terminal_amidation_excluded": true,
+    "n_terminal_modifications_excluded": true,
+    "unusual_amino_acids_excluded": true,
+    "allowed_intrachain_bond_types": []
+  },
+  "clustering_identity_threshold": 0.7,
+  "positive_source": "DBAASP, ribosomally synthesised monomers",
+  "negative_source": "UniProtKB/Swiss-Prot reviewed entries, presumed negatives",
+  "positive_filtering": [
+    {
+      "filter": "raw_dbaasp_records",
+      "sequences_before": 3270,
+      "sequences_after": 3270,
+      "sequences_removed": 0
+    },
+    {
+      "filter": "requires_measured_activity_against_named_species",
+      "sequences_before": 3270,
+      "sequences_after": 3224,
+      "sequences_removed": 46
+    },
+    {
+      "filter": "excludes_n_terminal_modifications",
+      "sequences_before": 3224,
+      "sequences_after": 3132,
+      "sequences_removed": 92
+    },
+    {
+      "filter": "excludes_disallowed_c_terminal_modifications",
+      "sequences_before": 3132,
+      "sequences_after": 2283,
+      "sequences_removed": 849
+    },
+    {
+      "filter": "excludes_unusual_amino_acids",
+      "sequences_before": 2283,
+      "sequences_after": 2170,
+      "sequences_removed": 113
+    },
+    {
+      "filter": "excludes_disallowed_bond_types",
+      "sequences_before": 2170,
+      "sequences_after": 913,
+      "sequences_removed": 1257
+    },
+    {
+      "filter": "requires_standard_amino_acids_only",
+      "sequences_before": 913,
+      "sequences_after": 913,
+      "sequences_removed": 0
+    },
+    {
+      "filter": "requires_length_within_range",
+      "sequences_before": 913,
+      "sequences_after": 861,
+      "sequences_removed": 52
+    },
+    {
+      "filter": "removes_exact_duplicate_sequences",
+      "sequences_before": 861,
+      "sequences_after": 861,
+      "sequences_removed": 0
+    }
+  ],
+  "negative_filtering": [
+    {
+      "filter": "raw_uniprot_records",
+      "sequences_before": 16098,
+      "sequences_after": 16098,
+      "sequences_removed": 0
+    },
+    {
+      "filter": "requires_standard_amino_acids_only",
+      "sequences_before": 16098,
+      "sequences_after": 15513,
+      "sequences_removed": 585
+    },
+    {
+      "filter": "requires_length_within_range",
+      "sequences_before": 15513,
+      "sequences_after": 15513,
+      "sequences_removed": 0
+    },
+    {
+      "filter": "removes_exact_duplicate_sequences",
+      "sequences_before": 15513,
+      "sequences_after": 11452,
+      "sequences_removed": 4061
+    },
+    {
+      "filter": "removes_sequences_also_present_among_positives",
+      "sequences_before": 11452,
+      "sequences_after": 11427,
+      "sequences_removed": 25
+    }
+  ],
+  "negative_sampling": {
+    "strategy": "length_matched",
+    "bin_width": 5,
+    "negatives_requested": 2583,
+    "negatives_sampled": 2583,
+    "bins_with_shortfall": {},
+    "total_shortfall_filled_from_wider_pool": 0
+  },
+  "final_positive_count": 861,
+  "final_negative_count": 2583,
+  "final_total_count": 3444
+}

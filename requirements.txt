@@ -1,0 +1,28 @@
+# Core scientific stack
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Protein language model
+# PyTorch is intentionally not pinned here. The CUDA build must be installed
+# from the PyTorch index before installing this file, otherwise pip resolves
+# to the CPU-only wheel. See the Installation section of README.md.
+torch>=2.2
+transformers>=4.40
+
+# Gradient boosting baseline
+xgboost>=2.0
+
+# HTTP access to DBAASP and UniProt
+requests>=2.31
+
+# Progress reporting for long operations
+tqdm>=4.66
+
+# Testing
+pytest>=8.0

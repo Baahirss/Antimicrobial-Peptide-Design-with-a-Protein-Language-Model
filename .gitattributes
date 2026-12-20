@@ -1,0 +1,31 @@
+# Normalise line endings so the repository is identical on Windows, macOS and
+# Linux. Text files are stored with LF and checked out with the platform's own
+# convention; the listed binary and generated formats are never converted.
+
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.toml text eol=lf
+*.cfg text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+# Notebooks are JSON. Diffing them line by line is rarely informative, because a
+# single edit rewrites execution counts and output blocks.
+*.ipynb text eol=lf linguist-documentation
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pt binary
+*.safetensors binary
+*.npy binary
+*.npz binary
+
+# The CSV datasets are generated, not authored, and are gitignored. The rule is
+# here so that a dataset committed deliberately is not line-ending normalised.
+*.csv -text

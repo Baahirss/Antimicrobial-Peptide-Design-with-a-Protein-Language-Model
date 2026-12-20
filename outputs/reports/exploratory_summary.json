@@ -1,0 +1,54 @@
+{
+  "dataset": "strict_ratio_1to1_length_matched",
+  "classes": [
+    {
+      "class": "antimicrobial",
+      "sequences": 861,
+      "unique_sequences": 861,
+      "length_minimum": 10,
+      "length_median": 26.0,
+      "length_mean": 27.670150987224158,
+      "length_maximum": 60,
+      "net_charge_mean": 4.07630662020906,
+      "net_charge_median": 3.4,
+      "mean_hydropathy_mean": -0.13415457461784916,
+      "hydrophobic_moment_mean": 0.31714741639291044,
+      "aromaticity_mean": 0.08873605188934738,
+      "lysine_fraction_mean": 0.11864689600573032,
+      "arginine_fraction_mean": 0.06818831700030245
+    },
+    {
+      "class": "presumed_non_antimicrobial",
+      "sequences": 861,
+      "unique_sequences": 861,
+      "length_minimum": 10,
+      "length_median": 27.0,
+      "length_mean": 27.713124274099883,
+      "length_maximum": 60,
+      "net_charge_mean": 1.569802555168409,
+      "net_charge_median": 1.0,
+      "mean_hydropathy_mean": -0.09074317026504877,
+      "hydrophobic_moment_mean": 0.18797589751210234,
+      "aromaticity_mean": 0.09365449247046498,
+      "lysine_fraction_mean": 0.06614131450720936,
+      "arginine_fraction_mean": 0.06022098001825282
+    }
+  ],
+  "clustering": {
+    "identity_threshold": 0.7,
+    "clusters": 1205,
+    "sequences": 1722,
+    "singleton_clusters": 1021,
+    "largest_cluster_size": 31,
+    "sequences_in_multi_member_clusters": 701,
+    "proportion_in_multi_member_clusters": 0.4071
+  },
+  "figures": [
+    "01_class_balance.png",
+    "02_length_distribution.png",
+    "03_cumulative_length.png",
+    "04_amino_acid_composition.png",
+    "05_physicochemical_descriptors.png",
+    "06_cluster_sizes.png"
+  ]
+}

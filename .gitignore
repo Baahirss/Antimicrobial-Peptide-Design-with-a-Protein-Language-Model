@@ -1,0 +1,47 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Downloaded and derived data.
+# No sequence data is committed. Every file under data/ is produced by
+# scripts/download_data.py and scripts/prepare_data.py, and the source
+# databases impose their own terms of use.
+data/raw/
+data/processed/
+data/embeddings/
+data/interim/
+
+# Cached model weights
+models/
+*.pt
+*.safetensors
+
+# Generated outputs.
+#
+# The figures and reports ARE committed, deliberately. They are small, and they
+# are the evidence behind every figure quoted in docs/. A reader should be able
+# to check a number against the report that produced it without first running a
+# pipeline that takes the better part of an hour. They are regenerable, so if
+# they ever disagree with the code, the code wins.
+#
+# Anything large or derived stays out.
+outputs/metrics/
+outputs/**/*.npy
+outputs/**/*.npz
+
+# Local working files that are not part of the project
+reference/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

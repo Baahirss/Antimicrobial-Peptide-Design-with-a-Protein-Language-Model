@@ -1,0 +1,62 @@
+{
+  "sequences": 861,
+  "source": "DBAASP positives after filtering",
+  "identity_definition": "identical residues in the best local alignment, divided by the length of the shorter sequence",
+  "threshold_in_use": 0.7,
+  "results": [
+    {
+      "clusters": 111,
+      "largest_cluster_size": 728,
+      "singleton_clusters": 93,
+      "sequences_in_multi_member_clusters": 768,
+      "proportion_in_multi_member_clusters": 0.892,
+      "identity_threshold": 0.4,
+      "elapsed_seconds": 40.0
+    },
+    {
+      "clusters": 255,
+      "largest_cluster_size": 536,
+      "singleton_clusters": 213,
+      "sequences_in_multi_member_clusters": 648,
+      "proportion_in_multi_member_clusters": 0.7526,
+      "identity_threshold": 0.5,
+      "elapsed_seconds": 63.3
+    },
+    {
+      "clusters": 434,
+      "largest_cluster_size": 67,
+      "singleton_clusters": 335,
+      "sequences_in_multi_member_clusters": 526,
+      "proportion_in_multi_member_clusters": 0.6109,
+      "identity_threshold": 0.6,
+      "elapsed_seconds": 78.1
+    },
+    {
+      "clusters": 543,
+      "largest_cluster_size": 31,
+      "singleton_clusters": 427,
+      "sequences_in_multi_member_clusters": 434,
+      "proportion_in_multi_member_clusters": 0.5041,
+      "identity_threshold": 0.7,
+      "elapsed_seconds": 77.1
+    },
+    {
+      "clusters": 630,
+      "largest_cluster_size": 14,
+      "singleton_clusters": 527,
+      "sequences_in_multi_member_clusters": 334,
+      "proportion_in_multi_member_clusters": 0.3879,
+      "identity_threshold": 0.8,
+      "elapsed_seconds": 1.1
+    },
+    {
+      "clusters": 711,
+      "largest_cluster_size": 12,
+      "singleton_clusters": 628,
+      "sequences_in_multi_member_clusters": 233,
+      "proportion_in_multi_member_clusters": 0.2706,
+      "identity_threshold": 0.9,
+      "elapsed_seconds": 0.3
+    }
+  ]
+}
